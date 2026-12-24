@@ -13,6 +13,7 @@ Most of this is unfinished, and I'm building it in the open.
 | **[Minecraft Modding Tools](https://github.com/Noisemaker111/minecraft-modding-tools)** | Port mods between versions and loaders, fix modpacks, find lag | [Downloadable](https://github.com/Noisemaker111/minecraft-modding-tools/releases/latest) for Windows and Linux |
 | **[Compute](https://github.com/Noisemaker111/compute)** | Run builds, tests and GPU jobs here or on another machine you trust | Early release |
 | **[jgengine](https://github.com/Noisemaker111/jgengine)** | A TypeScript game engine on three.js, made for coding agents | [Playable games](https://jgengine.com/games) and an npm package |
+| **[drive](https://github.com/Noisemaker111/drive)** | Drive a running game or app and pixel-diff its frame; a small standalone take on Marrow's idea | New. Your app has to speak its protocol |
 | **Reverse-engineering tools** | A decompiler and a live function hooker, both in Blood | Just started, not public yet |
 
 <p>
