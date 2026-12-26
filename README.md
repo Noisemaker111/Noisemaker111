@@ -1,5 +1,3 @@
-<img src="assets/banner.svg" width="100%" alt="NoisemakerJon: rebuilding games from their real files. Three small scenes labelled real, rebuilt and difference.">
-
 Hi, I'm Jon. I'm trying to rebuild games I love so they run better, by working from their real files and comparing against the real thing. I set the direction and AI coding agents write most of the code, so I lean hard on checks that can tell me when something only *looks* right.
 
 Most of this is unfinished, and I'm building it in the open.
