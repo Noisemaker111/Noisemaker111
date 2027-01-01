@@ -25,12 +25,12 @@ A new Minecraft 1.21.1 server and client, written in [Blood](https://github.com/
 
 Its sidekick, **[Minecraft Modding Tools](https://github.com/Noisemaker111/minecraft-modding-tools)**, moves mod jars to newer Minecraft versions without their source, fixes broken modpacks and finds what causes lag. [Download](https://github.com/Noisemaker111/minecraft-modding-tools/releases/latest)
 
-## Compute: one command, any machine
+## Compute: borrow a bigger machine from your terminal
 
-Put `compute` in front of a command. It picks a machine you trust, streams the output and brings changed files back.
+Put `compute` in front of a command. Ask for a GPU and it goes to a machine you trust, streams the output and brings changed files back.
 
 ```sh
-compute bun test                      # you never pick the machine
+compute bun test                      # run it, logged and timed
 compute --gpu=24 python train.py      # needs a 24 GB graphics card
 compute --each a,b,c ./bench.sh {}     # one job per item, in parallel
 compute --dry-run cargo build         # where would this run?
@@ -44,7 +44,7 @@ compute pair mint                     # 6-digit code to add a friend's PC
 
 - **[binary-decompile](https://github.com/Noisemaker111/binary-decompile):** C from a compiled program with no Java. One function in 0.15 s, against 14.7 s for Java Ghidra to start up and answer
 - **[runtime-hook](https://github.com/Noisemaker111/runtime-hook):** watched 600 methods of a booting Minecraft server through 67 million calls
-- **[Faster pasting on Windows](https://github.com/Noisemaker111/windows-paste-investigation):** tracked slow pastes in Codex CLI and Grok Build to one shared library, and made its big-text reads 45x faster
+- **[Faster pasting on Windows](https://github.com/Noisemaker111/windows-paste-investigation):** tracked slow pastes in Codex CLI and Grok Build to one shared library, with a patch that reads large input 45x faster in tests
 
 ## More things I've made
 
