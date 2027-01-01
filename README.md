@@ -48,17 +48,28 @@ compute pair mint                     # 6-digit code to add a friend's PC
 
 ## More things I've made
 
-- **[Fallout 4 multiplayer](https://github.com/Noisemaker111/fallout4multiplayer):** explore the wasteland with a friend over Steam ([video](https://www.youtube.com/watch?v=Qs3dNzXnnko))
 - **[A 35B model on an 8 GB graphics card](https://github.com/Noisemaker111/qwen4-jonslatest):** about 66 to 70 tokens a second on an RTX 3070
-- **[jgengine](https://github.com/Noisemaker111/jgengine):** a game engine made for coding agents, with [ten games you can play now](https://jgengine.com/games)
+- **[jgengine](https://github.com/Noisemaker111/jgengine):** a game engine made for coding agents, with [ten games you can play now](https://jgengine.com/games) (they're kinda bad right now)
 - **[7 Days to Die mods](https://github.com/Noisemaker111/7days-public-mods):** party portraits, shared waypoints, ground pings and more
-- **[My T3 Code](https://github.com/Noisemaker111/t3code-custom):** a custom app for running lots of coding agents at once
+- **[My T3 Code](https://github.com/Noisemaker111/t3code-custom):** a custom app for running lots of coding agents at once (really bad I think, idk)
 - **[OpenCode plugins](https://github.com/Noisemaker111/opencode-plugins):** including what's left on your subscriptions
 
-## Open source
+## Work in other people's projects
 
-Merged work in [OpenCode](https://github.com/anomalyco/opencode), [Videorc](https://github.com/TheOrcDev/videorc), [React Grab](https://github.com/aidenybai/react-grab), [Better-T-Stack](https://github.com/AmanVarshney01/create-better-t-stack) and [Parity](https://github.com/parity-labs/parity).
+**Merged pull requests**
 
-Thanks to [Blood](https://github.com/anomalyco/blood), [Calcite](https://github.com/tinuxongit/calcite) and [Horizon](https://playhorizon.dev).
+- [OpenCode](https://github.com/anomalyco/opencode/pull/29796): one-line fix for a page that jittered
+- [React Grab](https://github.com/aidenybai/react-grab/pull/40): OpenCode integration
+- [Videorc](https://github.com/TheOrcDev/videorc/pull/39): got it running on Windows
+- [Better-T-Stack](https://github.com/AmanVarshney01/create-better-t-stack/pull/831): Better-Auth + Convex setup steps, and [an AI SDK version fix](https://github.com/AmanVarshney01/create-better-t-stack/pull/785)
+- Parity: [landing page](https://github.com/parity-labs/parity/pull/1), [a transaction expiry fix](https://github.com/parity-labs/parity/pull/2), [the create page](https://github.com/parity-labs/parity/pull/3) and [token cards](https://github.com/parity-labs/parity/pull/4)
+- [KarpeSlop](https://github.com/CodeDeficient/KarpeSlop/pull/1): shorter reports by merging duplicate findings
+- [WriteEverythingForLLM](https://github.com/StephenBarnes/WriteEverythingForLLM/pull/1): internal IDs in exports
+
+**Issues I reported that got fixed**
+
+- mr-boxington on Windows: [building without Visual Studio](https://github.com/jdx/mr-boxington/issues/1280), [rebuilds breaking](https://github.com/jdx/mr-boxington/issues/1281), [links failing without admin rights](https://github.com/jdx/mr-boxington/issues/1282)
+- varlock: [a silent crash on Windows](https://github.com/dmno-dev/varlock/issues/1209)
+- T3 Code: [dev and live apps grouped together on the Windows taskbar](https://github.com/pingdotgg/t3code/issues/265)
 
 <sub>MC Hyper, OpenARK and its streaming are early; back up your worlds. Streaming needs ARK on Steam and a server that offers it. Not affiliated with or endorsed by Studio Wildcard, Mojang or Microsoft.</sub>
