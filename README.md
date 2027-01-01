@@ -1,6 +1,21 @@
 # Jon
 
-**I rebuild the games I love, from the ground up.** Minecraft and ARK, remade from their own game files, plus the tools it takes to do it.
+**I've been building with AI agents for a long time:** apps, game mods, developer tools, and right now Minecraft and ARK.
+
+## OpenARK: play ARK without the 338 GB install
+
+Start from a **324 MB** folder and stream the rest of the game as you explore. It's part of a new server, client and desktop app for ARK: Survival Evolved.
+
+- Mods load and server settings change while you keep playing
+- Fixes for stuck reloads and arrows that hit but don't count
+- Ammo wheel, knockout card, order wheel and a phone that brings your tames to you
+
+**[Download OpenARK](https://openark.noisemakerjon.com/)** · [Get the code](https://github.com/Noisemaker111/OpenARK) · [See the streaming timeline](https://openark.noisemakerjon.com/simulation)
+
+<p>
+  <a href="https://openark.noisemakerjon.com/"><img src="https://raw.githubusercontent.com/Noisemaker111/OpenARK/main/site/installer.png" width="63%" alt="The OpenARK desktop app, showing a server to join and the features it adds"></a>
+  <a href="https://github.com/Noisemaker111/OpenARK"><img src="https://raw.githubusercontent.com/Noisemaker111/OpenARK/main/ark-render/maps-art/TheIsland_relief.jpg" width="35%" alt="Relief map of ARK's The Island"></a>
+</p>
 
 ## MC Hyper: Minecraft without Java
 
@@ -8,41 +23,37 @@ A new Minecraft 1.21.1 server and client, written in [Blood](https://github.com/
 
 **Over 29,500 server behaviors already answer exactly like Minecraft's own code.** [See the live score](https://github.com/Noisemaker111/mc-hyper/tree/server-list) · **[Get the code](https://github.com/Noisemaker111/mc-hyper)**
 
-## OpenARK: ARK, rebuilt
+Its sidekick, **[Minecraft Modding Tools](https://github.com/Noisemaker111/minecraft-modding-tools)**, moves mod jars to newer Minecraft versions without their source, fixes broken modpacks and finds what causes lag. [Download](https://github.com/Noisemaker111/minecraft-modding-tools/releases/latest)
 
-A new server, client and desktop app for ARK: Survival Evolved, with a mod studio built in. Ammo wheel, knockout card, order wheel and tame phone included.
+## Compute: one command, any machine
 
-**[Download OpenARK](https://openark.noisemakerjon.com/)** · [Get the code](https://github.com/Noisemaker111/OpenARK)
+Put `compute` in front of a command. It picks a machine you trust, streams the output and brings changed files back.
 
-<p>
-  <a href="https://openark.noisemakerjon.com/"><img src="https://raw.githubusercontent.com/Noisemaker111/OpenARK/main/site/installer.png" width="63%" alt="The OpenARK desktop app, showing a server to join and the features it adds"></a>
-  <a href="https://github.com/Noisemaker111/OpenARK"><img src="https://raw.githubusercontent.com/Noisemaker111/OpenARK/main/ark-render/maps-art/TheIsland_relief.jpg" width="35%" alt="Relief map of ARK's The Island"></a>
-</p>
+```sh
+compute bun test                      # you never pick the machine
+compute --gpu=24 python train.py      # needs a 24 GB graphics card
+compute --each a,b,c ./bench.sh {}     # one job per item, in parallel
+compute --dry-run cargo build         # where would this run?
+compute why last                      # where did it go, and why?
+compute pair mint                     # 6-digit code to add a friend's PC
+```
 
-## Tools
+**[Get Compute](https://github.com/Noisemaker111/compute)**
 
-| Tool | What it does |
-|---|---|
-| **[Minecraft Modding Tools](https://github.com/Noisemaker111/minecraft-modding-tools)** | Port mods, fix modpacks, find lag. [Download](https://github.com/Noisemaker111/minecraft-modding-tools/releases/latest) |
-| **[Compute](https://github.com/Noisemaker111/compute)** | Send builds, tests and GPU jobs to any machine you trust |
-| **[binary-decompile](https://github.com/Noisemaker111/binary-decompile)** | Decompile Windows and Linux programs, no Java needed |
-| **[runtime-hook](https://github.com/Noisemaker111/runtime-hook)** | Watch and change a running game's values live |
-| **[taskmgr-blood](https://github.com/Noisemaker111/taskmgr-blood)** | Windows 11 Task Manager, drawn entirely on the CPU. Forked from [Hona's](https://github.com/Hona/taskmgr-blood) |
-| **[t3code-custom](https://github.com/Noisemaker111/t3code-custom)** | My take on [T3 Code](https://github.com/pingdotgg/t3code), for running many coding agents at once |
-| **[opencode-plugins](https://github.com/Noisemaker111/opencode-plugins)** | Plugins for OpenCode, including subscription usage tracking |
-| **[Shell Forensics](https://github.com/Noisemaker111/command-model)** | See what your coding agents really ran, and where they failed |
+## Taking things apart
 
-<p>
-  <a href="https://github.com/Noisemaker111/taskmgr-blood"><img src="https://raw.githubusercontent.com/Noisemaker111/taskmgr-blood/main/docs/processes.png" width="49%" alt="taskmgr-blood showing the processes tab"></a>
-  <a href="https://github.com/Noisemaker111/compute"><img src="https://raw.githubusercontent.com/Noisemaker111/compute/main/docs/media/hub-basic.png" width="49%" alt="Compute's hub showing one PC's CPU, memory and graphics card"></a>
-</p>
+- **[binary-decompile](https://github.com/Noisemaker111/binary-decompile):** C from a compiled program with no Java. One function in 0.15 s, against 14.7 s for Java Ghidra to start up and answer
+- **[runtime-hook](https://github.com/Noisemaker111/runtime-hook):** watched 600 methods of a booting Minecraft server through 67 million calls
+- **[Faster pasting on Windows](https://github.com/Noisemaker111/windows-paste-investigation):** tracked slow pastes in Codex CLI and Grok Build to one shared library, and made its big-text reads 45x faster
 
-## More
+## More things I've made
 
-- **[A 35B model on an 8 GB graphics card](https://github.com/Noisemaker111/qwen4-jonslatest)**, built on [PolyStrata](https://github.com/simplexai-labs/PolyStrata)
-- **[Fallout 4 multiplayer](https://github.com/Noisemaker111/fallout4multiplayer)**: explore the wasteland with a friend
-- **[7 Days to Die mods](https://github.com/Noisemaker111/7days-public-mods)**
-- **[jgengine](https://github.com/Noisemaker111/jgengine)**: a game engine made for coding agents, with [games you can play now](https://jgengine.com/games)
+- **[Fallout 4 multiplayer](https://github.com/Noisemaker111/fallout4multiplayer):** explore the wasteland with a friend over Steam ([video](https://www.youtube.com/watch?v=Qs3dNzXnnko))
+- **[A 35B model on an 8 GB graphics card](https://github.com/Noisemaker111/qwen4-jonslatest):** about 66 to 70 tokens a second on an RTX 3070
+- **[jgengine](https://github.com/Noisemaker111/jgengine):** a game engine made for coding agents, with [ten games you can play now](https://jgengine.com/games)
+- **[7 Days to Die mods](https://github.com/Noisemaker111/7days-public-mods):** party portraits, shared waypoints, ground pings and more
+- **[My T3 Code](https://github.com/Noisemaker111/t3code-custom):** a custom app for running lots of coding agents at once
+- **[OpenCode plugins](https://github.com/Noisemaker111/opencode-plugins):** including what's left on your subscriptions
 
 ## Open source
 
@@ -50,4 +61,4 @@ Merged work in [OpenCode](https://github.com/anomalyco/opencode), [Videorc](http
 
 Thanks to [Blood](https://github.com/anomalyco/blood), [Calcite](https://github.com/tinuxongit/calcite) and [Horizon](https://playhorizon.dev).
 
-<sub>MC Hyper and OpenARK are in active development; back up your worlds. Not affiliated with or endorsed by Studio Wildcard, Mojang or Microsoft. No game files are distributed here.</sub>
+<sub>MC Hyper, OpenARK and its streaming are early; back up your worlds. Streaming needs ARK on Steam and a server that offers it. Not affiliated with or endorsed by Studio Wildcard, Mojang or Microsoft.</sub>
