@@ -37,6 +37,10 @@ Its sidekick, **[Minecraft Modding Tools](https://github.com/Noisemaker111/minec
   <img src="https://raw.githubusercontent.com/Noisemaker111/OpenARK/main/ark-render/tools/mod/spell-book/icons/T_DinoGrimoire_Tek.png" width="110" alt="Tek Dino Book">
 </p>
 
+**Shrink Gate:** a dinosaur gate that makes anyone walking through it, you or your tames, 10x smaller. Walk back through to return to normal.
+
+**Middle-click dino card:** middle-click a wild dino to see its level, health and how many shots knock it out.
+
 ### 7 Days to Die mods
 
 | Mod | What it does |
