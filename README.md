@@ -48,6 +48,7 @@ compute pair mint                     # 6-digit code to add a friend's PC
 
 ## More things I've made
 
+- **[Fallout 4 multiplayer on the classic version](https://github.com/Noisemaker111/fallout4multiplayer):** my port of [ThePie88's FO4_Wrld](https://github.com/ThePie88/FO4_Wrld) to Fallout 4 1.10.163
 - **[A 35B model on an 8 GB graphics card](https://github.com/Noisemaker111/qwen4-jonslatest):** about 66 to 70 tokens a second on an RTX 3070
 - **[jgengine](https://github.com/Noisemaker111/jgengine):** a game engine made for coding agents, with [ten games you can play now](https://jgengine.com/games) (they're kinda bad right now)
 - **[7 Days to Die mods](https://github.com/Noisemaker111/7days-public-mods):** party portraits, shared waypoints, ground pings and more
