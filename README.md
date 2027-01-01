@@ -25,6 +25,39 @@ A new Minecraft 1.21.1 server and client, written in [Blood](https://github.com/
 
 Its sidekick, **[Minecraft Modding Tools](https://github.com/Noisemaker111/minecraft-modding-tools)**, moves mod jars to newer Minecraft versions without their source, fixes broken modpacks and finds what causes lag. [Download](https://github.com/Noisemaker111/minecraft-modding-tools/releases/latest)
 
+## Gaming
+
+### ARK mods
+
+**Dino Books** (in the works): held books that store your tamed dinos and bring them back onto glowing runes. Metal holds 3, Fabricator 5, Tek 7.
+
+<p>
+  <img src="https://raw.githubusercontent.com/Noisemaker111/OpenARK/main/ark-render/tools/mod/spell-book/icons/T_DinoTome_Metal.png" width="110" alt="Metal Dino Book">
+  <img src="https://raw.githubusercontent.com/Noisemaker111/OpenARK/main/ark-render/tools/mod/spell-book/icons/T_DinoCodex_Fabricator.png" width="110" alt="Fabricator Dino Book">
+  <img src="https://raw.githubusercontent.com/Noisemaker111/OpenARK/main/ark-render/tools/mod/spell-book/icons/T_DinoGrimoire_Tek.png" width="110" alt="Tek Dino Book">
+</p>
+
+### 7 Days to Die mods
+
+| Mod | What it does |
+|---|---|
+| **[Party Portraits](https://7daysmods.com/mods/jon-party-portraits)** | Your party on screen with faces, health, stamina and XP |
+| **[Follow](https://7daysmods.com/mods/jon-follow)** | Right-click a friend to follow them, on foot or driving |
+| **[Ground Pings](https://7daysmods.com/mods/jon-ground-pings)** | Middle-click to point something out to your party |
+| **[Shared Waypoints](https://7daysmods.com/mods/jon-shared-waypoints)** | Your map markers show up for your whole party |
+| **[Loot Skulls](https://7daysmods.com/mods/jon-loot-skulls)** | See which buildings you cleared and when loot comes back |
+| **[Category Storage](https://7daysmods.com/mods/jon-category-storage)** | Sort your loot into the right chests with one button |
+
+Browse them on [7daysmods.com](https://7daysmods.com) or get the [source and downloads](https://github.com/Noisemaker111/7days-public-mods).
+
+### Minecraft mods
+
+Coming soon.
+
+### Fallout 4
+
+**[Multiplayer on the classic version](https://github.com/Noisemaker111/fallout4multiplayer):** my port of [ThePie88's FO4_Wrld](https://github.com/ThePie88/FO4_Wrld) to Fallout 4 1.10.163.
+
 ## Compute: borrow a bigger machine from your terminal
 
 Put `compute` in front of a command. Ask for a GPU and it goes to a machine you trust, streams the output and brings changed files back.
@@ -48,10 +81,8 @@ compute pair mint                     # 6-digit code to add a friend's PC
 
 ## More things I've made
 
-- **[Fallout 4 multiplayer on the classic version](https://github.com/Noisemaker111/fallout4multiplayer):** my port of [ThePie88's FO4_Wrld](https://github.com/ThePie88/FO4_Wrld) to Fallout 4 1.10.163
 - **[A 35B model on an 8 GB graphics card](https://github.com/Noisemaker111/qwen4-jonslatest):** about 66 to 70 tokens a second on an RTX 3070
 - **[jgengine](https://github.com/Noisemaker111/jgengine):** a game engine made for coding agents, with [ten games you can play now](https://jgengine.com/games) (they're kinda bad right now)
-- **[7 Days to Die mods](https://github.com/Noisemaker111/7days-public-mods):** party portraits, shared waypoints, ground pings and more
 - **[My T3 Code](https://github.com/Noisemaker111/t3code-custom):** a custom app for running lots of coding agents at once (really bad I think, idk)
 - **[OpenCode plugins](https://github.com/Noisemaker111/opencode-plugins):** including what's left on your subscriptions
 
