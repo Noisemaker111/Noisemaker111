@@ -23,7 +23,8 @@ Beside it, **[Minecraft Modding Tools](https://github.com/Noisemaker111/minecraf
 ARK: Survival Evolved's server, client and desktop app (with a mod studio), rebuilt in Blood from the real game. **[Download](https://openark.noisemakerjon.com/)** · **[Code](https://github.com/Noisemaker111/OpenARK)**
 
 <p>
-  <a href="https://openark.noisemakerjon.com/"><img src="https://raw.githubusercontent.com/Noisemaker111/OpenARK/main/site/installer.png" width="100%" alt="The OpenARK desktop app, showing a server to join and the features it adds"></a>
+  <a href="https://openark.noisemakerjon.com/"><img src="https://raw.githubusercontent.com/Noisemaker111/OpenARK/main/site/installer.png" width="63%" alt="The OpenARK desktop app, showing a server to join and the features it adds"></a>
+  <a href="https://github.com/Noisemaker111/OpenARK"><img src="https://raw.githubusercontent.com/Noisemaker111/OpenARK/main/ark-render/maps-art/TheIsland_relief.jpg" width="35%" alt="Relief map of ARK's The Island"></a>
 </p>
 <p>
   <a href="https://github.com/Noisemaker111/OpenARK/blob/whole-list/score.json"><img alt="Server entries that match ARK" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FNoisemaker111%2FOpenARK%2Fwhole-list%2Fscore.json&query=%24.matched&label=server%3A%20entries%20that%20match%20ARK&color=c98a2b"></a>
@@ -47,16 +48,13 @@ Not yet a replacement for the real game or server. The entries are very differen
 | **[Shell Forensics](https://github.com/Noisemaker111/command-model)** | Reads what your coding agents actually ran in the shell, and how it failed |
 
 <p>
-  <a href="https://github.com/Noisemaker111/OpenARK"><img src="https://raw.githubusercontent.com/Noisemaker111/OpenARK/main/ark-render/maps-art/TheIsland_relief.jpg" width="33%" alt="Relief map of ARK's The Island"></a>
-  <a href="https://github.com/Noisemaker111/taskmgr-blood"><img src="https://raw.githubusercontent.com/Noisemaker111/taskmgr-blood/main/docs/processes.png" width="47%" alt="taskmgr-blood showing the processes tab"></a>
-</p>
-<p>
-  <a href="https://github.com/Noisemaker111/compute"><img src="https://raw.githubusercontent.com/Noisemaker111/compute/main/docs/media/hub-basic.png" width="60%" alt="Compute's hub showing one PC's CPU, memory and graphics card"></a>
+  <a href="https://github.com/Noisemaker111/taskmgr-blood"><img src="https://raw.githubusercontent.com/Noisemaker111/taskmgr-blood/main/docs/processes.png" width="49%" alt="taskmgr-blood showing the processes tab"></a>
+  <a href="https://github.com/Noisemaker111/compute"><img src="https://raw.githubusercontent.com/Noisemaker111/compute/main/docs/media/hub-basic.png" width="49%" alt="Compute's hub showing one PC's CPU, memory and graphics card"></a>
 </p>
 
 ## Side quests
 
-- **[Local models on a gaming PC](https://github.com/Noisemaker111/qwen4-jonslatest):** a 35B mixture-of-experts model (3B active) on one RTX 3070 with 8 GB, about 66–70 tokens/s in the fast build. That build misses my quality bar; the one that meets it does about 37–45.
+- **[Local models on a gaming PC](https://github.com/Noisemaker111/qwen4-jonslatest):** a 35B mixture-of-experts model (3B active) on one RTX 3070 with 8 GB, about 66–70 tokens/s in the fast build. That build misses my quality bar; the one that meets it does about 37–45. Built on a fork of [PolyStrata](https://github.com/simplexai-labs/PolyStrata).
 - **[Fallout 4 multiplayer](https://github.com/Noisemaker111/fallout4multiplayer):** walk around the same world with a friend. Early and buggy.
 - **[7 Days to Die mods](https://github.com/Noisemaker111/7days-public-mods):** the ones I've released.
 - **[jgengine](https://github.com/Noisemaker111/jgengine):** a TypeScript game engine on three.js, made for coding agents, with [playable games](https://jgengine.com/games).
@@ -75,7 +73,7 @@ Not yet a replacement for the real game or server. The entries are very differen
 | **Early** | Contributing to other people's web and agent tools. |
 | **Summer** | Started jgengine in TypeScript. |
 | **Early December** | Started on ARK and then Minecraft in **Rust**: a native ARK renderer, mod tooling, a Minecraft server rewrite. |
-| **Mid December** | Followed [Calcite](https://github.com/tinuxongit/calcite), a from-scratch Minecraft server that aims to match the original bug for bug. Some of my approach comes from seeing it. |
+| **Mid December** | Followed [Calcite](https://github.com/tinuxongit/calcite), a from-scratch Minecraft server that aims to match the original bug for bug. Some of my approach comes from seeing it. Forked [Horizon](https://github.com/horizon-rust/horizon) to try a mod layer on its Rust client. |
 | **Late December** | Tried [Blood](https://github.com/anomalyco/blood) and moved ARK, Minecraft and the tooling over. |
 
 **Next:** the MC Hyper client catching up to the server, and OpenARK looking and behaving like the real game at 1080p on Epic settings.
